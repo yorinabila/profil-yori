@@ -36,14 +36,13 @@ Saya senang mempelajari teknologi baru dan mengembangkan kemampuan melalui berba
 ## 📁 Struktur Repository
 
 ```text
-portfolio/
+profil-yori/
 ├── index.html
 ├── style.css
 ├── script.js
 ├── README.md
 └── assets/
     └── gallery/
-        └── images
 ```
 
 ## 🚀 Menjalankan Project
@@ -51,7 +50,7 @@ portfolio/
 1. Clone repository:
 
    ```bash
-   git clone https://github.com/yorinabila/portfolio.git
+git clone https://github.com/yorinabila/profil-yori.git
    ```
 
 2. Masuk ke folder project:
